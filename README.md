@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-sba-audit)](https://m8ven.ai/mcp/apumiaaifund/apumia-sba-audit?s=readme)
+
 # apumia-sba-audit
 
 Deterministic Zero-Float (`#![no_std]` Rust + Python `int`/cents) Use-of-Proceeds & DSCR Covenant Auditor for US SBA 7(a)/504 borrowers and CPAs.
